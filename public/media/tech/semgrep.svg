@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 72">
+  <rect x="2" y="8" width="44" height="44" rx="13" fill="#702BF7" opacity="0.12"/>
+  <circle cx="24" cy="30" r="8" fill="#702BF7"/>
+  <circle cx="31" cy="23" r="3" fill="#04C2FD"/>
+  <text x="58" y="29" font-family="'Outfit',system-ui,sans-serif" font-weight="700" font-size="16" fill="#312A71">Semgrep SAST</text>
+  <text x="58" y="48" font-family="'Outfit',system-ui,sans-serif" font-weight="500" font-size="11.5" fill="#702BF7" opacity="0.78">503 Rules</text>
+</svg>
