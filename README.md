@@ -38,6 +38,19 @@
   <img src="docs/screenshots/projects-featured.png" alt="Featured Production Projects Expanding Accordion" width="100%" />
 </p>
 
+### Technical Tracks (Custom Riso Illustrations) & Global Reach (Egypt Beacon)
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/technical-tracks.png" alt="Technical Tracks with Custom Duotone Riso Illustrations" /></td>
+    <td><img src="docs/screenshots/global-egypt.png" alt="Engineering Across Borders — Illuminated Egypt Wireframe Globe" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Technical Tracks</b> — Bespoke Indigo/Violet/Cyan Riso Editorial Illustrations</sub></td>
+    <td align="center"><sub><b>Global Reach</b> — Illuminated Egypt (Nile Delta) 3D Wireframe Constellation</sub></td>
+  </tr>
+</table>
+
 ### Engineering Pillars & Verified Credentials
 
 <table>
